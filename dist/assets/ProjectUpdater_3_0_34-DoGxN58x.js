@@ -1,0 +1,1 @@
+import{Ft as e,_n as t,ln as n}from"./index-C0gOWNh9.js";import{jr as r}from"./Editor-CL8AGUI0.js";var i=class{static async update(){let i=r.current.getPath(),a=t.join(i,`backups`);await e(a)&&await n(a)}};export{i as ProjectUpdater_3_0_34};

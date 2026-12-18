@@ -1,0 +1,1 @@
+import{_n as e,dn as t,in as n,vn as r}from"./index-C0gOWNh9.js";import{jr as i}from"./Editor-CL8AGUI0.js";var a=class{static async update(){if(r.IS_DESKTOP){let r=i.current.getPath(),a=await n(e.join(r,`system.json`));a&&(a.pathDLCS=e.join(window.env.appPath,`DLCs`),await t(e.join(r,`system.json`),a))}}};export{a as ProjectUpdater_3_0_33};

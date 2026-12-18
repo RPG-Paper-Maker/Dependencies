@@ -1,0 +1,1 @@
+import{_n as e,dn as t,in as n}from"./index-C0gOWNh9.js";import{jr as r}from"./Editor-CL8AGUI0.js";var i=class{static async update(){let i=r.current.getPath(),a=await n(e.join(i,`system.json`));if(a){for(let e of a.colors)e.a/=255;await t(e.join(i,`system.json`),a)}}};export{i as ProjectUpdater_3_0_22};

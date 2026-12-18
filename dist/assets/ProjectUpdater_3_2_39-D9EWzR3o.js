@@ -1,0 +1,1 @@
+import{Vn as e}from"./index-C0gOWNh9.js";import{s as t}from"./MainMenuBar-DM1tOssE.js";var n=class{static updateSendEvent(t){if(t.kind!==e.SEND_EVENT)return;let n=t.command;n[0]===1&&n.splice(5,0,0)}static async update(){await t.updateAllCommands(e=>this.updateSendEvent(e))}};export{n as ProjectUpdater_3_2_39};
